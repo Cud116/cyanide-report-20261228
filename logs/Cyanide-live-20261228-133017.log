@@ -1,0 +1,35 @@
+[LAUNCH] 13:28:42 trace: main: entry pid=1821 gate(bg=0,term=0) (round54)
+[LAUNCH] 13:28:42 trace: didFinishLaunching: entry pid=1821 gate(bg=0,term=0) (round54)
+
+# --- Cyanide live log opened 2026-12-28 13:28:42 (built 2026-12-27 22:06:46 UTC, binary 5AA8B659-4ED1-3726-BC36-8D44BDD265BF, round54) ---
+[13:28:42.945] [BUILD] Cyanide 2.0.2 (2000002) built 2026-12-27 22:06:46 UTC, binary 5AA8B659-4ED1-3726-BC36-8D44BDD265BF (round54)
+[13:28:42.952] [SETTINGS] SpringBoard Tools turned off (not adapted to iOS 27 yet)
+[LAUNCH] 13:28:43 trace: didFinishLaunching: exit pid=1821 gate(bg=0,term=0) (round54)
+[13:28:43.031] [URL] scene session FFF2DC56-919F-41E7-82E9-A4C413C6AE33 — new: no earlier switcher card
+[LAUNCH] 13:28:43 trace: scene willConnect: entry pid=1821 gate(bg=0,term=0) (round54)
+[13:28:43.031] [URL] connect: urls=0 src=- activities=[] handoff=- shortcut=-
+[LAUNCH] 13:28:43 trace: scene willConnect: exit pid=1821 gate(bg=0,term=0) (round54)
+[LAUNCH] 13:28:43 trace: sceneWillEnterForeground pid=1821 gate(bg=0,term=0) (round54)
+[LAUNCH] 13:28:43 trace: sceneDidBecomeActive: entry pid=1821 gate(bg=0,term=0) (round54)
+[13:28:43.295] [RepoTweaks] Default source refresh failed: A newer refresh of this source replaced this one.
+[13:28:44.877] [URL] app touched: opened by the user
+[LAUNCH] 13:29:06 trace: sceneWillResignActive pid=1821 gate(bg=0,term=0) (round54)
+[13:29:06.384] [EXCPORT] gate: backgrounded=1 — own-process exception-port traps now REFUSED
+[LAUNCH] 13:29:07 trace: sceneDidBecomeActive: entry pid=1821 gate(bg=1,term=0) (round54)
+[13:29:07.623] [EXCPORT] gate: backgrounded=0 — own-process exception-port traps allowed again
+[13:29:07.630] [UPDATE] auto-check skipped: throttled (24s since last, window=86400s)
+[LAUNCH] 13:29:28 trace: sceneWillResignActive pid=1821 gate(bg=0,term=0) (round54)
+[13:29:28.752] [EXCPORT] gate: backgrounded=1 — own-process exception-port traps now REFUSED
+[LAUNCH] 13:29:31 trace: sceneDidBecomeActive: entry pid=1821 gate(bg=1,term=0) (round54)
+[13:29:31.159] [EXCPORT] gate: backgrounded=0 — own-process exception-port traps allowed again
+[13:29:31.163] [UPDATE] auto-check skipped: throttled (47s since last, window=86400s)
+[LAUNCH] 13:29:40 trace: sceneWillResignActive pid=1821 gate(bg=0,term=0) (round54)
+[13:29:40.454] [EXCPORT] gate: backgrounded=1 — own-process exception-port traps now REFUSED
+[LAUNCH] 13:29:42 trace: sceneDidBecomeActive: entry pid=1821 gate(bg=1,term=0) (round54)
+[13:29:42.654] [EXCPORT] gate: backgrounded=0 — own-process exception-port traps allowed again
+[13:29:42.657] [UPDATE] auto-check skipped: throttled (59s since last, window=86400s)
+[LAUNCH] 13:29:47 trace: sceneWillResignActive pid=1821 gate(bg=0,term=0) (round54)
+[13:29:47.458] [EXCPORT] gate: backgrounded=1 — own-process exception-port traps now REFUSED
+[LAUNCH] 13:29:50 trace: sceneDidBecomeActive: entry pid=1821 gate(bg=1,term=0) (round54)
+[13:29:50.726] [EXCPORT] gate: backgrounded=0 — own-process exception-port traps allowed again
+[13:29:50.731] [UPDATE] auto-check skipped: throttled (67s since last, window=86400s)
